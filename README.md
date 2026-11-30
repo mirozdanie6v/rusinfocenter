@@ -42,3 +42,9 @@ Large generated source/media archives are stored as permanent GitHub Release ass
 
 ## Prototype boundary
 The migrated project preserves the v32 demonstration UI and client-side scenarios. Payment, Telegram sending, CRM/backend persistence and other production integrations remain demo/mocked until their backend implementation phase.
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
